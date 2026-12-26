@@ -1,5 +1,6 @@
 from flask import Flask, render_template, request, redirect, url_for
 from database import create_table, add_item, get_all_items, search_items
+from database import mark_resolved
 
 app = Flask(__name__)
 
@@ -39,6 +40,14 @@ def report():
         return redirect(url_for("home"))
 
     return render_template("report.html")
+
+
+@app.route("/resolve/<int:item_id>", methods=["POST"])
+def resolve(item_id):
+
+    mark_resolved(item_id)
+
+    return redirect(url_for("home"))
 
 
 if __name__ == "__main__":

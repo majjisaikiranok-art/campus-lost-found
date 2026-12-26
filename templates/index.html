@@ -100,16 +100,29 @@
 
             <div class="card-bottom">
 
-                <span>
-                    {{ 'Returned' if item['resolved'] else 'Active' }}
-                </span>
+    {% if item['resolved'] %}
 
-                <a href="tel:{{ item['contact'] }}">
-                    Contact Owner
-                </a>
+        <span>✓ Returned</span>
 
-            </div>
+    {% else %}
 
+        <span>Active</span>
+
+        <a href="tel:{{ item['contact'] }}">
+            Contact Owner
+        </a>
+
+        <form action="/resolve/{{ item['id'] }}" method="POST">
+
+            <button type="submit">
+                Mark Returned
+            </button>
+
+        </form>
+
+    {% endif %}
+
+</div>
         </div>
 
         {% else %}
