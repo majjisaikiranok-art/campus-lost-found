@@ -1,0 +1,300 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f9fc;
+    color: #182033;
+}
+
+/* Navbar */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: white;
+}
+
+.navbar h2 span {
+    color: #6558e8;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #333;
+    margin-left: 20px;
+}
+
+.report-btn {
+    background: #6558e8;
+    color: white !important;
+    padding: 12px 20px;
+    border-radius: 8px;
+}
+
+/* Hero */
+
+.hero {
+    text-align: center;
+    padding: 90px 20px 75px;
+    background: #eef0ff;
+}
+
+.tagline {
+    color: #6558e8;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    line-height: 1.2;
+}
+
+.hero h1 span {
+    color: #6558e8;
+}
+
+.subtitle {
+    color: #70788a;
+    margin: 18px auto 28px;
+    line-height: 1.7;
+}
+
+/* Search */
+
+.search-box {
+    display: flex;
+    max-width: 570px;
+    margin: auto;
+    background: white;
+    padding: 7px;
+    border-radius: 10px;
+}
+
+.search-box input {
+    flex: 1;
+    border: none;
+    outline: none;
+    padding: 12px;
+    min-width: 0;
+}
+
+.search-box button,
+.submit-btn {
+    background: #6558e8;
+    color: white;
+    border: none;
+    padding: 13px 22px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.hero-btn {
+    display: inline-block;
+    margin-top: 25px;
+    text-decoration: none;
+    color: #6558e8;
+    font-weight: bold;
+}
+
+/* Main content */
+
+.container {
+    max-width: 1150px;
+    margin: 65px auto;
+    padding: 0 20px;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.section-heading h2 {
+    font-size: 30px;
+}
+
+.item-count {
+    background: #e9e7ff;
+    color: #6558e8;
+    padding: 10px 15px;
+    border-radius: 20px;
+}
+
+/* Cards */
+
+.items-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.item-card {
+    background: white;
+    padding: 25px;
+    border-radius: 13px;
+    border: 1px solid #e9ebf1;
+    transition: 0.2s;
+}
+
+.item-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px #18203312;
+}
+
+.card-top,
+.card-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.status {
+    font-size: 11px;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.lost {
+    background: #ffe8e8;
+    color: #dc4545;
+}
+
+.found {
+    background: #e2f8ed;
+    color: #168b52;
+}
+
+.item-id {
+    color: #999;
+    font-size: 12px;
+}
+
+.item-card h3 {
+    margin: 22px 0 10px;
+    font-size: 21px;
+}
+
+.description {
+    color: #777;
+    line-height: 1.6;
+    min-height: 45px;
+}
+
+.item-info {
+    margin: 20px 0;
+    color: #666;
+    font-size: 13px;
+}
+
+.item-info p {
+    margin: 10px 0;
+}
+
+.card-bottom {
+    border-top: 1px solid #eee;
+    padding-top: 17px;
+    font-size: 12px;
+}
+
+.card-bottom a {
+    color: #6558e8;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.empty-state {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 50px;
+}
+
+/* Report form */
+
+.form-container {
+    max-width: 600px;
+    margin: 60px auto;
+    padding: 30px;
+}
+
+.form-container h1 {
+    font-size: 35px;
+}
+
+.report-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.report-form label {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.report-form input,
+.report-form textarea,
+.report-form select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.report-form textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.submit-btn {
+    margin-top: 10px;
+    font-size: 15px;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #888;
+    font-size: 13px;
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .items-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .navbar {
+        padding: 18px 5%;
+    }
+
+    .container {
+        margin-top: 40px;
+    }
+
+    .form-container {
+        margin: 30px auto;
+    }
+}
