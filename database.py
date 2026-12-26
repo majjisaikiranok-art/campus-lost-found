@@ -71,3 +71,15 @@ def search_items(keyword):
 
     conn.close()
     return items
+
+def mark_resolved(item_id):
+
+    conn = get_connection()
+
+    conn.execute(
+        "UPDATE items SET resolved = 1 WHERE id = ?",
+        (item_id,)
+    )
+
+    conn.commit()
+    conn.close()
